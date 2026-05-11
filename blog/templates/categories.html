@@ -1,0 +1,25 @@
+{% extends "master.html" %}
+
+{% block title %}
+Categories
+{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">All Categories</h2>
+
+<ul class="list-group">
+
+    {% for category in all_categories %}
+
+    <li class="list-group-item rounded-3 mb-2 border-0 shadow-sm">
+
+        {{ category.name }}
+
+    </li>
+
+    {% endfor %}
+
+</ul>
+
+{% endblock %}

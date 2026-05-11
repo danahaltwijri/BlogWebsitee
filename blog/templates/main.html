@@ -1,0 +1,23 @@
+{% extends "master.html" %}
+
+{% block title %}
+Main Page
+{% endblock %}
+
+{% block content %}
+
+<div class="text-center">
+    <h1 class="mb-4">Welcome to Blog Website</h1>
+
+    <p class="lead">
+        This project was created using Django Framework.
+    </p>
+
+    <div class="mt-4">
+        <a href="/blogs/" class="btn btn-primary btn-lg me-2">View Blogs</a>
+
+        <a href="/users/" class="btn btn-success btn-lg">View Users</a>
+    </div>
+</div>
+
+{% endblock %}

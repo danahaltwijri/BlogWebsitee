@@ -1,0 +1,31 @@
+{% extends "master.html" %}
+
+{% block title %}
+Comments
+{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">All Comments</h2>
+
+{% for comment in all_comments %}
+
+<div class="card border-0 shadow-sm rounded-4 mb-3">
+
+    <div class="card-body">
+
+        <h6>
+            Blog ID: {{ comment.post.id }}
+        </h6>
+
+        <p class="mt-2">
+            {{ comment.content }}
+        </p>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}
